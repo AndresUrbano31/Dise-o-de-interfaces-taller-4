@@ -21,7 +21,7 @@ export default function Home() {
 
           {/* ── LEFT PANEL ── */}
           <aside
-            className="relative flex flex-col justify-between md:w-[42%] min-h-[280px] md:min-h-[640px] rounded-3xl m-3 overflow-hidden"
+            className="relative flex flex-col justify-between md:w-[42%] min-h-[280px] md:min-h-[640px]   overflow-hidden"
           >
             {/* Background image covering the entire panel */}
             <img
